@@ -1,0 +1,15 @@
+{
+  "name": "project-speech-buddy",
+  "version": "1.0.0",
+  "description": "Một trang web 3D AI cho trẻ chậm nói",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "@google/generative-ai": "^0.11.3",
+    "dotenv": "^16.4.5"
+  }
+}
